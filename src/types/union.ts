@@ -285,8 +285,8 @@ export { case_ as unionCase };
  * const Result = union('Result', {
  *   switchOn: ResultType,
  *   cases: [
- *     case('ok', ResultType.ok, void()),
- *     case('error', ResultType.error, field('code', int32())),
+ *     unionCase('ok', ResultType.ok, voidType()),
+ *     unionCase('error', ResultType.error, field('code', int32())),
  *   ],
  * });
  *
